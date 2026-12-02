@@ -344,7 +344,7 @@ export default function About() {
                              text-cyan-400"
                 >
                   <AnimatedCounter
-                    value={700}
+                    value={1200}
                     suffix="+"
                   />
                 </h3>

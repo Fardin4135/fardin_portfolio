@@ -609,7 +609,7 @@ export default function Hero() {
               {/* PROFILE IMAGE */}
 
               <motion.img
-                src="/images/profile/fardin2.jpeg"
+                src="/images/profile/fardin-image.jpeg"
                 alt="Fardin Alam"
                 animate={{
                   y: [0, -10, 0],

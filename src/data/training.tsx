@@ -38,13 +38,13 @@ export const trainingData: Training[] = [
     id: 2,
 
     image:
-      "/images/training/Pune/Batch2.jpeg",
+      "/images/training/Mangalore/SIT.jpeg",
 
     college:
-      "Symboisis Skills and professional University",
+      "Srinivas Instiute of Technology",
 
     location:
-      "Pune, Maharashtra",
+      "Mangaore, Karnataka",
 
     program:
       "NSDC Skill Training",
@@ -52,7 +52,6 @@ export const trainingData: Training[] = [
     topics: [
       "Python",
       "Machine Learning",
-        "C programming",
         
     ],
 
@@ -64,7 +63,7 @@ export const trainingData: Training[] = [
     id: 3,
 
     image:
-      "/images/training/Nagpur/Batch1.jpeg",
+      "/images/training/Jaipur/jaipur.jpeg",
 
     college:
       "Ramdeobaba University",
@@ -73,12 +72,10 @@ export const trainingData: Training[] = [
       "Nagpur, Maharashtra",
 
     program:
-      "Skill Training",
+      "NSDC Skill Training",
 
     topics: [
-      "Python",
-      "Data Structure And Algo",
-      "Leetcode",
+      "C Programming(IBM)",
       "Problem Solving"
     ],
 
@@ -114,7 +111,87 @@ export const trainingData: Training[] = [
   },
 
     {
-    id: 4,
+    id: 5,
+
+    image:
+      "/images/training/Kerala/kerala_01.jpeg",
+
+    college:
+      "Srinivas University",
+
+    location:
+      "Mangalore, Karnataka",
+
+    program:
+      "Skill Training",
+
+    topics: [
+      "Frontend Development",
+      "Presentation",
+      "Project Making"
+      
+    ],
+
+    description:
+      "Conducted interactive technical sessions and practical exercises for students.",
+  },
+
+
+      {
+    id: 6,
+
+    image:
+      "/images/training/Bhopal/Bhopal_Batch1.jpeg",
+
+    college:
+      "Scope Global Skill University",
+
+    location:
+      "Bhopal, Madhya Pradesh",
+
+    program:
+      "NSDC Skill Training",
+
+    topics: [
+      "Html",
+      "CSS",
+      "JavaScript",
+      "Project Making"
+      
+    ],
+
+    description:
+      "Conducted interactive technical sessions and practical exercises for students.",
+  },
+
+  
+  {
+    id: 7,
+
+    image:
+      "/images/training/Pune/Batch2.jpeg",
+
+    college:
+      "Symboisis Skills and professional University",
+
+    location:
+      "Pune, Maharashtra",
+
+    program:
+      "NSDC Skill Training",
+
+    topics: [
+      "Python",
+      "Data-Science",
+        "C programming",
+        
+    ],
+
+    description:
+      "Delivered practical training sessions focused on programming fundamentals and technical skills.",
+  },
+     {
+    id: 8,
 
     image:
       "/images/training/Mangalore/Batch1.jpeg",
@@ -139,32 +216,57 @@ export const trainingData: Training[] = [
     description:
       "Conducted interactive technical sessions and practical exercises for students.",
   },
-
-
-      {
-    id: 5,
+     {
+    id: 9,
 
     image:
-      "/images/training/Bhopal/Bhopal_Batch1.jpeg",
+      "/images/training/Chennai/chennai.jpeg",
 
     college:
-      "Scope Global Skill University",
+      "Hindustan Institue of technologies",
 
     location:
-      "Bhopal, Madhya Pradesh",
+      "Chennai, Tamin Nadu",
 
     program:
       "NSDC Skill Training",
 
     topics: [
-      "Html",
-      "CSS",
-      "JavaScript",
+      "Dart",
+      "Presentation",
       "Project Making"
       
     ],
 
     description:
       "Conducted interactive technical sessions and practical exercises for students.",
+  },
+
+    {
+    id: 10,
+
+    image:
+      "/images/training/Nagpur/Batch1.jpeg",
+
+    college:
+      "Ramdeobaba University",
+
+    location:
+      "Nagpur, Maharashtra",
+
+    program:
+      "Skill Training",
+
+    topics: [
+      "Python",
+      "Data Structure And Algo",
+      "Leetcode",
+      "Problem Solving"
+    ],
+
+    description:
+      "Conducted interactive technical sessions and practical exercises for students.",
   }
+
+
 ];
