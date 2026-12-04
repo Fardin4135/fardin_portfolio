@@ -117,10 +117,10 @@ export const trainingData: Training[] = [
       "/images/training/Kerala/kerala_01.jpeg",
 
     college:
-      "Srinivas University",
+      "Federal Institute Of Technology",
 
     location:
-      "Mangalore, Karnataka",
+      "Kochi, Kerala",
 
     program:
       "Skill Training",
